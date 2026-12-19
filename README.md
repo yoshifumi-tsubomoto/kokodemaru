@@ -94,6 +94,12 @@ GitHub（アプリのプログラムを配るだけ）
 
 採点アプリ（`docs/`）は、だれでも無料で使えます。中に入っている部品（React、PDF.js など）は、それぞれの部品のライセンスに従います（アプリの「データと情報管理」の画面に一覧があります）。
 
+## 文字認識モデルの出典
+
+記号の読み取りに使う文字認識モデルの学習に、ETL文字データベース を使用しています（配っているのは学習済みのモデルだけで、データベースの画像そのものは入っていません）。
+
+> Electrotechnical Laboratory, Japanese Technical Committee for Optical Character Recognition, ETL Character Database, 1973-1984
+
 ## 作った人
 
 坪本 吉史（中学校 理科）
