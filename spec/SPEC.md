@@ -68,7 +68,7 @@
 - `questions`：問題ごとの `no`・`viewpoint`（`thinking` か、それ以外）・`points`・`answer`（正答を見せないときは `null`）・`keyImage`
 - `students`：生徒ごとの `email`・`label`・`total`・`knowledge`・`thinking`・`marks`（問題の順。`'o'`・`'x'`・部分点の数字・`null`＝採点していない）・`bin`・`image`
 
-本物の `manifest.json` には生徒の情報が入っているので、Claude に渡してもらわない。形を確かめたいときは、採点アプリの体験（`?demo`）で作った ZIP を使う。
+本物の `manifest.json` には生徒の情報が入っているので、Claude に渡してもらわない。形を確かめたいときは、採点アプリの体験（https://yoshifumi-tsubomoto.github.io/kokodemaru/?demo ）で作った ZIP を使う。
 
 一覧は10分間、控えから読む（`manifests_`）。書いたら `clearCache_()` を呼ぶ。
 
@@ -84,13 +84,15 @@
 | 得点の分布の図 | `student.html` の `histogram` |
 | 〇△✕の出し方 | `student.html` の `markCell` |
 | 色・文字の大きさ | `styles.html` |
-| 平均や分布を出さない | `Code.js` の `getMyResults` で返すのをやめ、`student.html` の表示も消す（画面だけ消しても、中身は届いてしまう） |
+| 平均や分布を出さない | `Code.js` の `getMyResults` で返すのをやめ（`average`・`distribution`・`bin`・`count`。正答率は `rates` と `rates_`）、`student.html` の表示（`card`・`histogram`、正答率の列と並べかえは `rowsOf`・`sortRows`）も消す（画面だけ消しても、中身は届いてしまう） |
 | 先生用の画面 | `admin.html` の `loadTests`・`preview`・`removeTest` と `Code.js` の `adminListTests` |
 
 「振り返りを書く欄」のように、生徒が書いたものを残す機能を足すときは、
 - 書く先は、先生のドライブの新しいスプレッドシートにし、権限が増えることを先に伝える（`appsscript.json` にスプレッドシートの権限が要る）
 - だれの分かは `me_()` で決め、`LockService` で順番に書く
 - `=`・`+`・`-`・`@` で始まる文字が数式にならないよう、文字として保存する
+
+直したら、`Code.js` の `APP_VERSION` を `'1.2.0（自分で変更）'` のようにする（もとにした版がわかるように。横のコメントの「採点アプリと同じにする」は、作者が配布するときの決まりなので、ここでは気にしない）。
 
 ---
 
@@ -99,7 +101,7 @@
 - 動きは、**テスト用のダッシュボード**でしか確かめられない。テンプレートをもう1つコピーして、採点アプリの体験（架空の答案）で作った ZIP を入れる。生徒の画面は、先生用の画面の「この生徒の画面を確認」で見る。
 
 ## 6. 入れ方・新しい版
-貼り替え方と、新しい版が出たときの入れ直し方は [guide/08-kaizou.md](../guide/08-kaizou.md)。`APP_VERSION` は、もとにした版がわかるように `'1.2.0（自分で変更）'` のようにする。
+貼り替え方と、新しい版が出たときの入れ直し方は [guide/08-kaizou.md](../guide/08-kaizou.md)。
 
 ## 7. ライセンス
 `dashboard/` は Apache License 2.0。自分の学校で使うために直すだけなら、何も書かなくてよい。人に渡すときは `LICENSE` と `NOTICE` を付け、もとの版（v1.2.0）と、どこを変えたかを書く。

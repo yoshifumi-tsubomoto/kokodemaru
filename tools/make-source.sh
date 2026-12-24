@@ -8,6 +8,9 @@ mkdir -p "$T/$N/tools" "$T/$N/guide" kaizou
 cp -r dashboard spec CLAUDE.md LICENSE NOTICE "$T/$N/"
 cp tools/check.js "$T/$N/tools/"
 cp guide/05-dashboard.md guide/08-kaizou.md "$T/$N/guide/"
+# zip に入れないページへのリンクは、GitHub のページに向ける
+U=https://github.com/yoshifumi-tsubomoto/kokodemaru/blob/main/guide
+sed -i -E "s#\]\((README|tameshi|04-nagare|06-data|07-faq)\.md#]($U/\1.md#g" "$T/$N"/guide/*.md
 rm -f "kaizou/$N-source.zip"
 (cd "$T" && zip -qrX "$OLDPWD/kaizou/$N-source.zip" "$N")
 rm -rf "$T"
