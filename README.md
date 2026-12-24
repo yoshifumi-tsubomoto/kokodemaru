@@ -84,6 +84,10 @@ GitHub（アプリのプログラムを配るだけ）
 
 [Releases](https://github.com/yoshifumi-tsubomoto/kokodemaru/releases) に、版ごとの変わったことを書いています。
 
+## 自分の学校に合わせて直す
+
+生徒ダッシュボードは、仕様書とソースコードを Claude（AI）に渡して、したいことを日本語で頼むと、直して使えます。手順は [guide/08-kaizou.md](guide/08-kaizou.md)、仕様書は [spec/SPEC.md](spec/SPEC.md) にあります。
+
 ## ライセンス（コピー・改変・再配布の条件）
 
 生徒ダッシュボードのコード（`dashboard/`）は、[Apache License 2.0](LICENSE) で配っています。
