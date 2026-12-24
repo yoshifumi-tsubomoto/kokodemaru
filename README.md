@@ -86,21 +86,28 @@ GitHub（アプリのプログラムを配るだけ）
 
 ## 自分の学校に合わせて直す
 
-生徒ダッシュボードは、仕様書とソースコードを Claude（AI）に渡して、したいことを日本語で頼むと、直して使えます。手順は [guide/08-kaizou.md](guide/08-kaizou.md)、仕様書は [spec/SPEC.md](spec/SPEC.md) にあります。
+仕様書とソースコードを Claude（AI）に渡して、したいことを日本語で頼むと、直して使えます。
+
+| 直すもの | ソースコード | 手順 | 仕様書 |
+|---|---|---|---|
+| 生徒ダッシュボード | [`dashboard/`](dashboard) | [guide/08-kaizou.md](guide/08-kaizou.md) | [spec/SPEC.md](spec/SPEC.md) |
+| 採点アプリ本体 | [`app/`](app) | [guide/09-kaizou-app.md](guide/09-kaizou-app.md) | [spec/SPEC-app.md](spec/SPEC-app.md) |
 
 ## ライセンス（コピー・改変・再配布の条件）
 
-生徒ダッシュボードのコード（`dashboard/`）は、[Apache License 2.0](LICENSE) で配っています。
+採点アプリ本体（`app/`）と生徒ダッシュボード（`dashboard/`）のコードは、[Apache License 2.0](LICENSE) で配っています。
 
 - 無料でコピー・改変・再配布できます。有料で配ることもできます
 - 自分の学校で使うために直すだけなら、何も書かなくてかまいません
 - **改変したものをほかの人に配るとき**は、[NOTICE](NOTICE) を残し、**もとにした版**（例：v1.0.0）と、**どこを変えたか**を書いてください
 
-採点アプリ（`docs/`）は、だれでも無料で使えます。中に入っている部品（React、PDF.js など）は、それぞれの部品のライセンスに従います（アプリの「データと情報管理」の画面に一覧があります）。
+`docs/` は、`app/` を組み立てた、公開中の採点アプリです。だれでも無料で使えます。中に入っている部品（React、PDF.js など）は、それぞれの部品のライセンスに従います（アプリの「データと情報管理」の画面に一覧があります）。
 
 ## 文字認識モデルの出典
 
 記号の読み取りに使う文字認識モデルの学習に、ETL文字データベース を使用しています（配っているのは学習済みのモデルだけで、データベースの画像そのものは入っていません）。
+
+改変したものを配るときも、この出典を残してください。
 
 > Electrotechnical Laboratory, Japanese Technical Committee for Optical Character Recognition, ETL Character Database, 1973-1984
 

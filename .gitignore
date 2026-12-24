@@ -3,3 +3,5 @@
 
 # 直すときの控え・できあがり
 moto/
+node_modules/
+dist/

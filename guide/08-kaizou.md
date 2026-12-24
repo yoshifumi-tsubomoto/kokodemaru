@@ -2,7 +2,7 @@
 
 [← 目次](README.md)
 
-生徒が結果を見る「生徒ダッシュボード」は、直して使えます。仕様書とソースコードを Claude（AI）に渡して、したいことを日本語で頼みます。採点アプリ本体は、できあがったプログラムだけを公開しているので、直せません。本体への要望は、連絡フォームから送ってください。
+生徒が結果を見る「生徒ダッシュボード」は、直して使えます。仕様書とソースコードを Claude（AI）に渡して、したいことを日本語で頼みます。採点アプリ本体を直したいときは、[9. 採点アプリ本体を直す](09-kaizou-app.md) を見てください。
 
 **はじめに知っておくこと**
 - 答案・得点・名簿や、本物のテストで作った ZIP は、Claude に渡さないでください。渡すのはソースコードだけです。
@@ -11,7 +11,7 @@
 - ほかの生徒の結果が見えるようになる直しは、しないでください。
 
 ## 用意するもの
-- [ソースコード一式（zip）](https://github.com/yoshifumi-tsubomoto/kokodemaru/raw/main/kaizou/kokodemaru-dashboard-source.zip)：生徒ダッシュボードの仕様書・ソースコード・検査の道具が入っています
+- [ソースコード一式（zip）](https://github.com/yoshifumi-tsubomoto/kokodemaru/raw/main/kaizou/kokodemaru-source.zip)：仕様書・ソースコード・検査の道具が入っています（採点アプリ本体の分も入っています）
 - Claude のアカウント
 - テスト用のダッシュボード（下の 1）
 
@@ -74,7 +74,7 @@ Claude が自分でファイルを読み、直し、検査まで行います。
 ## 新しい版が出たら
 直したところを残したいときは、新しい版をそのまま貼らずに、Claude に入れ直してもらいます。
 
-1. 新しい[ソースコード一式](https://github.com/yoshifumi-tsubomoto/kokodemaru/raw/main/kaizou/kokodemaru-dashboard-source.zip)を展開します。
+1. 新しい[ソースコード一式](https://github.com/yoshifumi-tsubomoto/kokodemaru/raw/main/kaizou/kokodemaru-source.zip)を展開します。
 2. 残しておいたフォルダの `dashboard` を、名前を `dashboard_jibun` に変えて、新しいフォルダの中に入れます。前の `moto` もあれば入れます。
 3. 「`dashboard_jibun` で変えたところを、新しい版の `dashboard` に入れ直してください。仕様書を読んでください」と頼みます。
 4. もう一度、試してから入れます。
@@ -85,4 +85,4 @@ Claude が自分でファイルを読み、直し、検査まで行います。
 ## 学校のきまり
 直したものも、もとのアプリと同じく、学校の情報管理のきまりに従って使ってください。生徒の結果の見せ方が変わる直しは、使う前に管理職などに確かめてください。
 
-[← 前：7. よくある質問](07-faq.md)
+[← 前：7. よくある質問](07-faq.md)　[次：9. 採点アプリ本体を直す →](09-kaizou-app.md)

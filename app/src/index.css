@@ -1,0 +1,17 @@
+:root {
+  --text: #1f2328;
+  --muted: #656d76;
+  --bg: #ffffff;
+  --panel: #f6f8fa;
+  --border: #d0d7de;
+  --accent: #0969da;
+  --symbol: #cf222e;
+  --manual: #0969da;
+  --term: #1a7f37;
+  --explain: #bc4c00;
+  font: 15px/1.5 system-ui, 'Segoe UI', 'Hiragino Sans', 'Meiryo', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }

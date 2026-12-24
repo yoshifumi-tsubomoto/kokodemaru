@@ -1,7 +1,15 @@
-ココデマル ダッシュボード v1.2.0
+ココデマル
+  採点アプリ本体（app/） v1.8.0
+  生徒ダッシュボード（dashboard/） v1.2.0
 Copyright 2026 坪本 吉史
 https://github.com/yoshifumi-tsubomoto/kokodemaru
 
 このソフトウェアは Apache License 2.0 で配っています（LICENSE を見てください）。
-改変したものを配るときは、このファイルを残し、もとにした版（上の v1.2.0）と、
+改変したものを配るときは、このファイルを残し、もとにした版（上の番号）と、
 どこを変えたかを書いてください。
+
+採点アプリ本体の文字認識モデル（app/src/assets/glyph-model.json）の学習に、ETL文字データベースを使用しています。
+Electrotechnical Laboratory, Japanese Technical Committee for Optical Character Recognition,
+ETL Character Database, 1973-1984
+
+app/ が使う部品（React、PDF.js など）は、それぞれの部品のライセンスに従います（app/src/appInfo.ts に一覧があります）。
